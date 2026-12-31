@@ -7,6 +7,7 @@
 - Página de capítulos: `index.html` (abrila con doble clic, o activá GitHub Pages: `PASO-A-PASO/05-ACTIVAR-LA-PAGINA.md`).
 - Para que Codex o Grok escriban el capítulo del día: `PASO-A-PASO/`.
 - Miniaturas listas para subir: `THUMBNAILS.md` (las del capítulo 1 están en `saga/season-01/thumbs/s01e01/`).
+- Regla de calidad visual (antes y después, comparar con referencias, rehacer si no se ve de cine): `CALIDAD-VISUAL.md`.
 - Look que buscamos (mundo de videojuego brillante): `REFERENCIAS-VISUALES.md`.
 - Cómo hacerlo viral (capítulos de 20 minutos): `VIRALIDAD.md`.
 - Fórmula de serie que dura años (estructura de capítulos): `FORMULAS-DE-SERIE.md`.
