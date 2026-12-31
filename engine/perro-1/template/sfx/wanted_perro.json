@@ -1,0 +1,1018 @@
+[
+ {
+  "name": "break_glass",
+  "query": "glass break shatter",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "break_wood",
+  "query": "wood crack break",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "break_plate",
+  "query": "plate smash ceramic",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "crash_metal",
+  "query": "metal crash clang",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "sword_swing",
+  "query": "sword swoosh swing",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.0
+ },
+ {
+  "name": "sword_clang",
+  "query": "sword clash metal",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "laser_zap",
+  "query": "laser blaster shot",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.0
+ },
+ {
+  "name": "cannon_boom",
+  "query": "cannon shot boom",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "explosion",
+  "query": "explosion blast",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 15,
+  "keep": 3.0
+ },
+ {
+  "name": "arrow_whoosh",
+  "query": "arrow whoosh bow",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.0
+ },
+ {
+  "name": "fire_burst",
+  "query": "fire whoosh ignite",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "lava_bubble",
+  "query": "lava bubbling magma",
+  "kind": "loop",
+  "min": 8,
+  "max": 180
+ },
+ {
+  "name": "lightning",
+  "query": "lightning strike crack",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "thunder_rumble",
+  "query": "thunder rumble storm",
+  "kind": "loop",
+  "min": 8,
+  "max": 180
+ },
+ {
+  "name": "water_big_splash",
+  "query": "big water splash",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.5
+ },
+ {
+  "name": "water_bubbles",
+  "query": "underwater bubbles",
+  "kind": "loop",
+  "min": 8,
+  "max": 180
+ },
+ {
+  "name": "river",
+  "query": "river stream water",
+  "kind": "loop",
+  "min": 8,
+  "max": 180
+ },
+ {
+  "name": "cat_meow",
+  "query": "cat meow",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "kitten_meow",
+  "query": "kitten meow small",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.2
+ },
+ {
+  "name": "dog_bark",
+  "query": "dog bark single",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.2
+ },
+ {
+  "name": "puppy_whine",
+  "query": "puppy whine",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "parrot",
+  "query": "parrot squawk",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "rooster",
+  "query": "rooster crow",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "chicken",
+  "query": "chicken cluck",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "cow_moo",
+  "query": "cow moo",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "frog",
+  "query": "frog croak",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "pig_oink",
+  "query": "pig oink",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "horse_neigh",
+  "query": "horse neigh",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "bear_growl",
+  "query": "bear growl",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "birds",
+  "query": "birds chirping morning",
+  "kind": "loop",
+  "min": 8,
+  "max": 180
+ },
+ {
+  "name": "cute_squeak",
+  "query": "squeaky toy squeak",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.0
+ },
+ {
+  "name": "sparkle",
+  "query": "magic sparkle twinkle",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "boing",
+  "query": "boing spring cartoon",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.0
+ },
+ {
+  "name": "bubble_pop",
+  "query": "bubble pop",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 0.6
+ },
+ {
+  "name": "munch",
+  "query": "eating crunch bite",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.0
+ },
+ {
+  "name": "block_break",
+  "query": "stone crumble break",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.0
+ },
+ {
+  "name": "block_place",
+  "query": "wood block tap place",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 0.5
+ },
+ {
+  "name": "step_grass",
+  "query": "footstep grass",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 0.5
+ },
+ {
+  "name": "xp_ding",
+  "query": "small chime ding",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.2
+ },
+ {
+  "name": "door_creak",
+  "query": "door creak wood",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "chest_open",
+  "query": "wooden chest open",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "record_scratch",
+  "query": "record scratch vinyl",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.2
+ },
+ {
+  "name": "sad_trombone",
+  "query": "sad trombone fail",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "rimshot",
+  "query": "rimshot drum joke",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "crickets",
+  "query": "crickets night",
+  "kind": "loop",
+  "min": 8,
+  "max": 180
+ },
+ {
+  "name": "dramatic_sting",
+  "query": "dramatic orchestra sting",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "fail_buzzer",
+  "query": "wrong answer buzzer",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "air_horn",
+  "query": "air horn",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "bonk",
+  "query": "cartoon bonk hit",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 0.8
+ },
+ {
+  "name": "slide_whistle",
+  "query": "slide whistle",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "crowd_laugh",
+  "query": "audience laughter",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 15,
+  "keep": 4.0
+ },
+ {
+  "name": "crowd_aww",
+  "query": "audience aww",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 15,
+  "keep": 3.0
+ },
+ {
+  "name": "crowd_gasp",
+  "query": "crowd gasp surprise",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "energy_charge",
+  "query": "energy charge up power",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 15,
+  "keep": 3.0
+ },
+ {
+  "name": "energy_blast",
+  "query": "energy blast beam",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "power_impact",
+  "query": "heavy impact punch hit",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "shockwave",
+  "query": "shockwave boom whoosh",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.5
+ },
+ {
+  "name": "magic_spell",
+  "query": "magic spell cast",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "teleport",
+  "query": "teleport whoosh shimmer",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "force_field",
+  "query": "force field hum shield",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "electric_zap",
+  "query": "electric zap spark",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.0
+ },
+ {
+  "name": "electric_hum",
+  "query": "electric buzz hum",
+  "kind": "loop",
+  "min": 8,
+  "max": 180
+ },
+ {
+  "name": "wind_gust",
+  "query": "strong wind gust",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "wind_storm",
+  "query": "wind storm howling",
+  "kind": "loop",
+  "min": 8,
+  "max": 180
+ },
+ {
+  "name": "water_whoosh",
+  "query": "water whoosh splash wave",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "earth_rumble",
+  "query": "earth rumble rock",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "rock_smash",
+  "query": "rock smash crash",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "ice_crack",
+  "query": "ice crack freeze",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "fire_whoosh_big",
+  "query": "fire whoosh flame burst",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.5
+ },
+ {
+  "name": "fire_roar",
+  "query": "roaring fire big",
+  "kind": "loop",
+  "min": 8,
+  "max": 180
+ },
+ {
+  "name": "punch_hit",
+  "query": "punch hit body",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 0.8
+ },
+ {
+  "name": "kick_whoosh",
+  "query": "fast whoosh swish",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 0.6
+ },
+ {
+  "name": "body_fall",
+  "query": "body fall thud",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.0
+ },
+ {
+  "name": "ground_slam",
+  "query": "ground slam heavy thud",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "rain_drop_hit",
+  "query": "raindrop drip single",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 0.6
+ },
+ {
+  "name": "ocean_waves",
+  "query": "ocean waves beach",
+  "kind": "loop",
+  "min": 8,
+  "max": 180
+ },
+ {
+  "name": "wave_crash",
+  "query": "wave crash shore",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "underwater",
+  "query": "underwater ambience",
+  "kind": "loop",
+  "min": 8,
+  "max": 180
+ },
+ {
+  "name": "jungle",
+  "query": "jungle ambience birds",
+  "kind": "loop",
+  "min": 8,
+  "max": 180
+ },
+ {
+  "name": "forest_day",
+  "query": "forest birds day",
+  "kind": "loop",
+  "min": 8,
+  "max": 180
+ },
+ {
+  "name": "night_ambience",
+  "query": "night ambience insects",
+  "kind": "loop",
+  "min": 8,
+  "max": 180
+ },
+ {
+  "name": "hail",
+  "query": "hail storm",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "waterfall",
+  "query": "waterfall",
+  "kind": "loop",
+  "min": 8,
+  "max": 180
+ },
+ {
+  "name": "lion_roar",
+  "query": "lion roar",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "elephant",
+  "query": "elephant trumpet",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "monkey",
+  "query": "monkey chatter",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "owl",
+  "query": "owl hoot",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "duck",
+  "query": "duck quack",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.0
+ },
+ {
+  "name": "goat",
+  "query": "goat bleat",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "sheep",
+  "query": "sheep baa",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "wolf_howl",
+  "query": "wolf howl",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 15,
+  "keep": 4.0
+ },
+ {
+  "name": "snake_hiss",
+  "query": "snake hiss",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "bee_buzz",
+  "query": "bee buzz",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "whale",
+  "query": "whale song",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 30,
+  "keep": 5.0
+ },
+ {
+  "name": "seagull",
+  "query": "seagull",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "big_roar",
+  "query": "large animal roar growl",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "big_footstep",
+  "query": "giant footstep boom",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "alligator",
+  "query": "alligator growl hiss",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "car_horn",
+  "query": "car horn",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "bike_bell",
+  "query": "bicycle bell",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.0
+ },
+ {
+  "name": "church_bell",
+  "query": "church bell",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 15,
+  "keep": 4.0
+ },
+ {
+  "name": "phone_ring",
+  "query": "phone ringing",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "doorbell",
+  "query": "doorbell",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "knock_door",
+  "query": "knock door",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "glass_clink",
+  "query": "glass clink",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.0
+ },
+ {
+  "name": "coins",
+  "query": "coins drop",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "paper_crumple",
+  "query": "paper crumple",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.0
+ },
+ {
+  "name": "zipper",
+  "query": "zipper",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.0
+ },
+ {
+  "name": "typing",
+  "query": "keyboard typing",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "camera_flash",
+  "query": "camera flash",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.0
+ },
+ {
+  "name": "balloon_pop",
+  "query": "balloon pop",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 0.6
+ },
+ {
+  "name": "cork_pop",
+  "query": "cork pop",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 0.8
+ },
+ {
+  "name": "crowd_market",
+  "query": "market crowd ambience",
+  "kind": "loop",
+  "min": 8,
+  "max": 180
+ },
+ {
+  "name": "kids_cheer",
+  "query": "children cheering",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "applause",
+  "query": "applause clapping",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 15,
+  "keep": 4.0
+ },
+ {
+  "name": "whistle_blow",
+  "query": "referee whistle",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.0
+ },
+ {
+  "name": "fireworks",
+  "query": "fireworks explosion",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "cartoon_run",
+  "query": "cartoon running feet",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ },
+ {
+  "name": "cartoon_fall",
+  "query": "cartoon falling whistle",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "spring_jump",
+  "query": "spring jump",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.0
+ },
+ {
+  "name": "squish",
+  "query": "squish slime",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 0.8
+ },
+ {
+  "name": "fart_cartoon",
+  "query": "cartoon fart",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 0.8
+ },
+ {
+  "name": "gong",
+  "query": "gong",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "drumroll",
+  "query": "drum roll",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 15,
+  "keep": 4.0
+ },
+ {
+  "name": "tada",
+  "query": "fanfare short",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "suspense_hit",
+  "query": "suspense hit sting",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "heartbeat",
+  "query": "heartbeat",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 3.0
+ },
+ {
+  "name": "clock_alarm",
+  "query": "alarm clock ring",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 2.0
+ },
+ {
+  "name": "magic_wand",
+  "query": "magic wand twinkle",
+  "kind": "oneshot",
+  "min": 0.05,
+  "max": 10,
+  "keep": 1.5
+ }
+]

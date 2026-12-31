@@ -1,0 +1,6 @@
+interface:
+  display_name: "Perro 1"
+  short_description: "Blocky narrated shorts in English, new cinematic look"
+  default_prompt: "Usa $perro-1 para escribir un guion nuevo en ingles."
+policy:
+  allow_implicit_invocation: true

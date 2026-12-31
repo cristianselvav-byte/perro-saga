@@ -1,0 +1,20 @@
+# Perro: the plan ("la versión madre"), from his words on Dec 30-31 2026
+
+Priority now (Dec 31): 1) Lucius video, 2) the 16-scripts page, 3) Perro. Perro must never take render time from 1 and 2.
+Perro 1 = English. From Dec 31 everything new in Perro 1 is in English only (it already has enough Spanish). Perro 2 = all Spanish.
+Copyright line: original characters, effects and designs only. No Marvel, Harry Potter, film, anime or meme characters (no names, costumes, logos, signature moves or symbols). Historical figures are fine.
+
+| # | Item | Status |
+|---|---|---|
+| 1 | Cinematic look "perro": vivid colours, clear town, sharp, sun rays, depth of field on the hero | done, tested on stills + 3 s motion |
+| 2 | Viral script mode (7 beats), viral titles with hashtags, approved description shape | done (viral-scripts.md / guiones-virales.md) |
+| 3 | Film camera moves: 360 orbit, top-down, high, worm's-eye, dutch tilt, crash zoom, reveal rise, POV, side tracking | done (story_helpers.py) |
+| 4 | Costume pieces: cape, wizard-style hat, crown, helmet, beard, mustache, glasses, top hat, tricorn, laurel, headband, armour, scarf, eye mask | done in code, needs a still check |
+| 5 | Semi-humanoid "toon" body (rounder, tapered limbs, bigger head) next to the blocky one, still clearly a cartoon | in progress |
+| 6 | Animals and dinosaurs | in progress |
+| 7 | Power effects: fire, thunder, lightning, water/earth/wind/ice bending style, anime-style energy attacks, realistic effects | to do |
+| 8 | Water and ocean styles, beach, waves; maps; big structures | to do |
+| 9 | Sound library: about 100 new free sounds (list in template/sfx/wanted_perro.json); 26 in so far; keep retrying sources slowly, make sounds in code where downloads fail | ongoing |
+| 10 | Series mode (Perro 1): story bible, recurring cast, seasons, episodes, a big ongoing story with an ending | to do |
+| 12 | Asset library: buildings, cars, boats, planes, cranes, lights, maps, more (original) | to do |
+| 11 | English memes / viral info for Perro 1; Spanish memes, phrases, songs for Perro 2 | first version done; keep updating |

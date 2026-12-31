@@ -1,0 +1,42 @@
+{
+ "title": "The Rulebook of Oddport",
+ "language": "en",
+ "logline": "In the seaside town of Oddport, every rule ever written in the town's ancient Rulebook comes true, and when the pages start writing themselves, a clumsy twelve-year-old nicknamed Oops is the only one who can read them.",
+ "tone": "Funny, mysterious, warm, cinematic. For the whole family. Laughs every minute, a mystery every episode, a heart every season. No gore, no romance, no swearing, no real brands, no famous characters.",
+ "world_rules": [
+  "Whatever is written in the Rulebook becomes true in Oddport at the next sunrise.",
+  "Only the Keeper's family can see new pages appear; everyone else just feels the change.",
+  "A rule can only be undone by a new rule that rhymes with it.",
+  "The Rulebook cannot be destroyed, but it can be lost, and it always comes back to the person who needs it most.",
+  "Outside the town line, the rules stop working, so nobody who leaves remembers them clearly."
+ ],
+ "cast": {
+  "oops": {"name": "Oops (Orson Marlow)", "age": 12, "role": "hero and narrator", "look": "blocky kid, mustard hoodie, one shoelace always untied", "flaw": "trips over everything, which keeps landing him in exactly the right place", "voice": "fast, hopeful, self-mocking", "secret": "he is the next Keeper and does not know it"},
+  "bea": {"name": "Grandma Bea Marlow", "age": 81, "role": "Oops's grandmother, retired lighthouse keeper", "look": "toon body, white bun, yellow raincoat, round glasses", "flaw": "answers every question with an old saying", "voice": "slow, warm, sneaky", "secret": "she was the last Keeper and hid the Rulebook 40 years ago"},
+  "juno": {"name": "Juno Park", "age": 12, "role": "Oops's best friend, inventor", "look": "toon body, purple overalls, goggles on her head", "flaw": "builds a machine for every problem, even tiny ones", "voice": "quick, confident, nerdy"},
+  "tully": {"name": "Mayor Tully", "age": 7, "role": "the youngest mayor in history (a rule made him mayor)", "look": "small toon body, crown and cape too big for him", "flaw": "bans whatever he does not understand", "voice": "bossy, squeaky, secretly scared"},
+  "hootley": {"name": "Professor Hootley", "age": 64, "role": "history teacher, wizard-style robe and pointy hat", "look": "blocky, long grey beard, star-dotted hat", "flaw": "turns every lesson into a dramatic story", "voice": "theatrical, booming"},
+  "rex": {"name": "Rex", "age": "unknown", "role": "a gentle T-rex-style dinosaur who works as the town mail carrier", "look": "green toon dinosaur with a mail bag", "flaw": "tiny arms, so he delivers mail by tossing it with his tail", "voice": "deep, polite, says very little"},
+  "shade": {"name": "Shade", "age": "as old as Oops", "role": "Oops's shadow, who quit once and came back", "look": "dark blocky figure with glowing eyes", "flaw": "always two steps behind", "voice": "dry, sarcastic whisper"},
+  "hush": {"name": "Mr. Hush", "age": "nobody knows", "role": "Season 1 mystery antagonist, a quiet man in a grey coat who collects lost sounds", "look": "tall blocky figure, grey coat, top hat, no mouth on his face", "flaw": "cannot make any sound himself", "voice": "none; he writes on cards", "secret": "he is the first rule ever written, trying to be un-written"},
+  "pip": {"name": "Pip", "age": 3, "role": "Juno's parrot, repeats things at the worst moment", "look": "red parrot", "voice": "squawky copies of other characters"}
+ },
+ "locations": {
+  "lighthouse": "Grandma Bea's old lighthouse at the end of the pier, home of the Marlows",
+  "square": "Town square with the clock tower, the fountain and the market stalls",
+  "school": "Oddport School, Professor Hootley's history classroom and the hallway",
+  "harbour": "The harbour, boats, the fish market and the crane",
+  "library": "The town library with the locked basement",
+  "beach": "Pebble Beach and the tide pools",
+  "townline": "The painted line on the hill road where the rules stop",
+  "workshop": "Juno's garage workshop full of half-built machines",
+  "townhall": "Town hall with Mayor Tully's giant chair",
+  "caves": "The sea caves under the cliffs, reachable only at low tide",
+  "streets": "The crooked streets, rooftops and stairways of Oddport"
+ },
+ "seasons": [
+  {"n": 1, "title": "The Pages That Write Themselves", "episodes": 20, "arc": "New rules appear every night in a book nobody has seen in 40 years. Oops finds the Rulebook, learns that rhyming rules can undo bad ones, and discovers that a silent man is stealing the town's sounds to erase the very first rule. Finale: Grandma Bea is revealed as the last Keeper, and Oops must write a rule that saves Mr. Hush instead of defeating him."},
+  {"n": 2, "title": "Beyond the Town Line", "episodes": 20, "arc": "The Rulebook goes missing on the other side of the town line, where rules stop working. Oops and Juno travel into the plain world, where nobody believes them, and meet the Keepers of other towns."},
+  {"n": 3, "title": "The Last Rule", "episodes": 20, "arc": "Every town's rulebook is fading. The kids learn the books were written by the people of each town, and the final rule must be written by everyone at once. Series ending: Oops becomes Keeper and writes the rule that lets every town keep its magic."}
+ ]
+}

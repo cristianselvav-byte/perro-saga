@@ -1,0 +1,11 @@
+# perro-saga
+
+**Perro**: el motor de videos animados (versión experimental de Lechita) y **Perro 1**: la saga *The Rulebook of Oddport*, un capítulo de 20 minutos por día, en inglés.
+
+- Página de capítulos: `index.html` (abrila con doble clic, o activá GitHub Pages: `PASO-A-PASO/05-ACTIVAR-LA-PAGINA.md`).
+- Para que Codex o Grok escriban el capítulo del día: `PASO-A-PASO/`.
+- Biblia de la serie: `SERIES-BIBLE.md` y `saga/bible.json`. Temporada 1: `saga/season-01/OUTLINE.md`.
+- Géneros (una carpeta por género, nunca mezclados): `generos/INDICE-GENEROS.md`.
+- Motor: `engine/perro-1` (inglés) y `engine/perro-2` (español). Sin audios ni videos: esos viven en tu Google Drive.
+- Lista de 1000 ideas: `engine/PERRO-1000-IDEAS.md`.
+- Guía de español para Perro 2 (tildes, acentos por país, humor permitido): `espanol/GUIA-ESPANOL.md`, revisor: `python3 scripts/tildes.py guion.txt`.

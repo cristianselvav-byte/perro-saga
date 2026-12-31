@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perro saga</title>
+<meta name="claude:search" content="Página de la saga de Perro 1: The Rulebook of Oddport, una serie animada en inglés con un capítulo de 20 minutos por día. Muestra temporadas y capítulos, escenas con marcas de emoción, botones para copiar con o sin marcas y marcar como leído.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff6ec,#16112a);--ink:light-dark(#24163a,#fbf1ff);--card:light-dark(#fff,#241c40);--sea:light-dark(#2f7fd0,#4a8fe0);--sun:#ffc42e;--pink:light-dark(#ff8fb8,#c0508a);--mute:light-dark(#7a6a8a,#b8a8d0);--line:light-dark(#efdcea,#362a5a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+header{background:linear-gradient(180deg,var(--pink),var(--sea));color:#fff;padding:26px 16px 70px;position:relative;overflow:hidden}
+header .w,main{max-width:1100px;margin:0 auto}
+h1{font:800 clamp(32px,6vw,52px)/1.05 'Baloo 2',sans-serif;margin:0}
+header p{max-width:680px;margin:8px 0 0;font-size:17px}
+.waves{position:absolute;left:0;right:0;bottom:-2px;height:60px}
+main{padding:0 16px 60px;margin-top:-40px;position:relative}
+.seasons{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+button{font:700 15px Nunito,sans-serif;border:0;border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer;background:var(--card);color:var(--ink);box-shadow:0 2px 0 var(--line)}
+button.on{background:var(--sun);color:#24163a}
+button:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px}
+.ep{flex:none;width:150px;scroll-snap-align:start;background:var(--card);border-radius:18px;padding:12px;text-align:left;box-shadow:0 3px 0 var(--line);transition:transform .2s}
+.ep:hover{transform:translateY(-3px)}.ep.on{outline:3px solid var(--sun)}
+.ep b{display:block;font:800 22px 'Baloo 2',sans-serif}.ep small{display:block;color:var(--mute)}
+.ep.read b::after{content:" ✓";color:#3ccf7a}.ep.soon{opacity:.55}
+.view{background:var(--card);border-radius:24px;padding:22px clamp(16px,3vw,32px);box-shadow:0 4px 0 var(--line);animation:up .45s ease both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+h2{font:800 clamp(26px,4vw,38px)/1.1 'Baloo 2',sans-serif;margin:4px 0}
+.meta{color:var(--mute);font-size:14px}
+.yt{background:var(--bg);border-radius:12px;padding:8px 12px;margin:10px 0;font-weight:700}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.prev{border-left:4px solid var(--sea);padding:6px 12px;margin:12px 0;color:var(--mute)}
+.scene{border-top:2px dashed var(--line);padding:16px 0;animation:up .5s ease both}
+.scene h3{font:700 18px 'Baloo 2',sans-serif;margin:0 0 4px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.shot{font-size:13px;color:var(--mute);margin-bottom:8px}
+.line{margin:6px 0;max-width:72ch}.who{font-weight:800;color:var(--sea);margin-right:6px}
+.line.narrator .who{color:var(--pink)}
+.tag{color:var(--mute);font-size:.88em;font-style:italic}
+.plain .tag{display:none}
+.cliff{background:var(--sun);color:#24163a;border-radius:16px;padding:12px 16px;font-weight:700;margin-top:10px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#24163a;color:#fff;padding:10px 18px;border-radius:999px;opacity:0;transition:opacity .3s}
+.toast.show{opacity:1}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="w"><h1 id="title">Perro saga</h1><p id="logline">Cargando la saga…</p></div>
+<svg class="waves" viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0 30 Q150 0 300 30 T600 30 T900 30 T1200 30 V60 H0Z" fill="var(--bg)"><animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0 30 Q150 0 300 30 T600 30 T900 30 T1200 30 V60 H0Z;M0 30 Q150 60 300 30 T600 30 T900 30 T1200 30 V60 H0Z;M0 30 Q150 0 300 30 T600 30 T900 30 T1200 30 V60 H0Z"/></path></svg></header>
+<main>
+<div class="seasons" id="seasons"></div>
+<div class="strip" id="strip"></div>
+<div id="view"></div>
+</main>
+<div class="toast" id="toast">Copiado</div>
+<script src="saga/data.js"></script>
+<script>{
+const S = window.SAGA || {bible:{title:"Perro saga",logline:"",seasons:[]},cast:{},episodes:[]};
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store = { get(k){ try { return JSON.parse(localStorage.getItem(k) || "null"); } catch { return null; } }, set(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+let read = store.get("perro-read") || {}, plain = store.get("perro-plain") || false;
+let season = 1, cur = null;
+$("title").textContent = S.bible.title; $("logline").textContent = S.bible.logline;
+const name = w => w === "narrator" ? "Narrator" : w === "card" ? "Card" : w === "crowd" ? "Crowd" : (S.cast[w] || w).split(" (")[0];
+const strip = t => t.replace(/\[[^\]]*\]\s*/g, "").replace(/\s+/g, " ").trim();
+const tagged = t => esc(t).replace(/\[([^\]]*)\]/g, '<span class="tag">[$1]</span>');
+// mode "voice": what ElevenLabs reads (marks in place, no names, no cues); "full": the whole script with names and cues; "plain": no marks
+function text(ep, mode, only){ return ep.scenes.filter(s => !only || s.n === only).map(s => {
+  const lines = s.lines.filter(([w]) => mode !== "voice" || w !== "card").map(([w,t]) => mode === "voice" ? t : `${w === "narrator" ? "" : name(w).toUpperCase() + ": "}${mode === "plain" ? strip(t) : t}`).join("\n");
+  return mode === "voice" ? lines : `SCENE ${s.n} - ${s.place.toUpperCase()}, ${s.time.toUpperCase()}\n(MUSIC: ${s.music}) (SFX: ${s.sfx.join(", ")}) (CAMERA: ${s.shot})\n` + lines; }).join("\n\n"); }
+function toast(m){ const t = $("toast"); t.textContent = m; t.classList.add("show"); setTimeout(() => t.classList.remove("show"), 1400); }
+async function copy(s){ try { await navigator.clipboard.writeText(s); toast("Copiado"); } catch { toast("No se pudo copiar"); } }
+function seasons(){ $("seasons").innerHTML = S.bible.seasons.map(s => `<button data-s="${s.n}" class="${s.n === season ? "on" : ""}">Temporada ${s.n}: ${esc(s.title)}</button>`).join(""); }
+function stripView(){
+  const info = S.bible.seasons.find(s => s.n === season) || {episodes: 20};
+  const have = S.episodes.filter(e => e.season === season);
+  $("strip").innerHTML = Array.from({length: info.episodes}, (_, i) => { const e = have.find(x => x.episode === i + 1);
+    return e ? `<button class="ep ${read[e.id] ? "read" : ""} ${cur && cur.id === e.id ? "on" : ""}" data-e="${e.id}"><b>Cap. ${e.episode}</b>${esc(e.title)}<small>${e.date} · ${e.minutes} min</small></button>`
+             : `<button class="ep soon" disabled><b>Cap. ${i + 1}</b>Próximamente<small>un capítulo por día</small></button>`; }).join("");
+}
+function show(id){
+  cur = S.episodes.find(e => e.id === id); if (!cur) { $("view").innerHTML = `<div class="view"><h2>Todavía no hay capítulos</h2></div>`; return; }
+  $("view").innerHTML = `<article class="view ${plain ? "plain" : ""}">
+   <div class="meta">Temporada ${cur.season} · Capítulo ${cur.episode} · ${cur.date} · ${cur.words} palabras · unos ${cur.minutes} min</div>
+   <h2>${esc(cur.title)}</h2><div class="yt">${esc(cur.yt)}</div><p>${esc(cur.logline)}</p>
+   ${cur.previously ? `<div class="prev"><b>Antes en la saga:</b> ${esc(cur.previously)}</div>` : ""}
+   <div class="tools"><button id="cpV">Copiar para ElevenLabs</button><button id="cpT">Copiar guion completo</button><button id="cpP">Copiar sin emociones</button><button id="tg">${plain ? "Mostrar emociones" : "Ocultar emociones"}</button><button id="rd">${read[cur.id] ? "Marcado como leído ✓" : "Marcar como leído"}</button></div>
+   ${cur.scenes.map((s, i) => `<section class="scene" style="animation-delay:${Math.min(i, 8) * 60}ms"><h3><span>Escena ${s.n} · ${esc(s.place)} · ${esc(s.time)}</span><button data-cp="${s.n}">Copiar escena</button></h3><div class="shot">🎬 ${esc(s.shot)} · 🎵 ${esc(s.music)} · 🔊 ${esc(s.sfx.join(", "))}</div>
+     ${s.lines.map(([w, t]) => `<p class="line ${w}"><span class="who">${esc(name(w))}</span>${tagged(t)}</p>`).join("")}</section>`).join("")}
+   <div class="cliff">Gancho para mañana: ${esc(cur.cliff)}</div></article>`;
+  stripView(); location.hash = cur.id;
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.s) { season = +b.dataset.s; seasons(); stripView(); const f = S.episodes.find(x => x.season === season); if (f) show(f.id); else { cur = null; $("view").innerHTML = `<div class="view"><h2>Esta temporada todavía no empieza</h2></div>`; } }
+  else if (b.dataset.e) show(b.dataset.e);
+  else if (b.dataset.cp) copy(text(cur, plain ? "plain" : "voice", +b.dataset.cp));
+  else if (b.id === "cpV") copy(text(cur, "voice"));
+  else if (b.id === "cpT") copy(text(cur, "full"));
+  else if (b.id === "cpP") copy(text(cur, "plain"));
+  else if (b.id === "tg") { plain = !plain; store.set("perro-plain", plain); show(cur.id); }
+  else if (b.id === "rd") { read[cur.id] = !read[cur.id]; store.set("perro-read", read); show(cur.id); }
+});
+const start = S.episodes.find(e => e.id === location.hash.slice(1)) || S.episodes[S.episodes.length - 1];
+if (start) season = start.season;
+seasons(); stripView(); if (start) show(start.id); else show("");
+}</script></body></html>

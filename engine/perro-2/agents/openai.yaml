@@ -1,0 +1,6 @@
+interface:
+  display_name: "Perro 2"
+  short_description: "Cortos de bloques narrados, historias de Nicaragua"
+  default_prompt: "Usa $perro-2 para escribir un guion nuevo en espanol."
+policy:
+  allow_implicit_invocation: true
