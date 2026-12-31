@@ -11,6 +11,13 @@ BANNED = ["harry potter","hogwarts","marvel","avengers","spider-man","spiderman"
 MIN_W, MAX_W, MIN_S, MAX_S = 2500, 3200, 12, 26
 
 def words(ep): return sum(len(TAG.sub("", l["text"]).split()) for s in ep["scenes"] for l in s["lines"])
+def stamp_data():
+    """Give data.js a new ?v= on every rebuild so phones don't keep an old copy."""
+    import time
+    p = os.path.join(ROOT, "index.html"); h = open(p, encoding="utf-8").read()
+    h2 = re.sub(r'src="saga/data\.js(\?v=\d+)?"', f'src="saga/data.js?v={int(time.time())}"', h)
+    if h2 != h: open(p, "w", encoding="utf-8").write(h2)
+
 def thumbs(e):
     d = os.path.join(ROOT, "saga", f"season-{e['season']:02d}", "thumbs", f"s{e['season']:02d}e{e['episode']:02d}")
     return [f"saga/season-{e['season']:02d}/thumbs/s{e['season']:02d}e{e['episode']:02d}/{f}" for f in sorted(os.listdir(d)) if f.endswith((".png", ".jpg"))] if os.path.isdir(d) else []
@@ -120,4 +127,5 @@ if __name__ == "__main__":
     if len(dates) != len(set(dates)): bad += 1; print("two episodes share a date (one episode per day)")
     build(eps)
     print(f"{len(eps)} episode(s) checked, {bad} with problems. saga/data.js rebuilt.")
+    stamp_data()
     sys.exit(1 if bad else 0)
