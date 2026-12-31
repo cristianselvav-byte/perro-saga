@@ -38,6 +38,9 @@ Oddport is a crooked seaside town. Whatever is written in its ancient Rulebook b
 8. **Cliffhanger (30 s):** a new line appears in the book, or a secret slips out. Always open a door for tomorrow.
 Long-story tools: the hero's journey across the whole series (call, refusal, mentor, threshold, tests, the darkest moment, the return), soap-opera style secrets that pay off weeks later, and classic-cinema patience in finales (slower shots, more silence).
 
+## Long-running series formula
+Every episode closes its own problem and moves the season's big thread, like the team-hero shows that have run for decades: same comforting shape every week, a repeated 'power moment' (in Oddport: the rhyme is written and the ink glows, always with the same shot and music), the problem growing bigger before the win, and a short villain scene at the end. Full guide in `FORMULAS-DE-SERIE.md`.
+
 ## Voice and emotion guide (ElevenLabs-ready)
 - Every spoken line starts with a mark in square brackets. Use 5 or more per 100 words.
 - Useful marks: [pause] [long pause] [sighs] [whispers] [shouts] [laughs] [giggles] [gasps] [gulps] [nervous] [scared] [panicking, fast] [crying] [sniffs] [amazed] [curious] [deadpan] [sarcastic] [warm, gentle] [proud] [mischievously] [mysterious, slow] [creepy, slow] [excited, fast] [yawns] [storytelling].

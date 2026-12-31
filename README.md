@@ -7,6 +7,7 @@
 - Miniaturas listas para subir: `THUMBNAILS.md` (las del capítulo 1 están en `saga/season-01/thumbs/s01e01/`).
 - Look que buscamos (mundo de videojuego brillante): `REFERENCIAS-VISUALES.md`.
 - Cómo hacerlo viral (capítulos de 20 minutos): `VIRALIDAD.md`.
+- Fórmula de serie que dura años (estructura de capítulos): `FORMULAS-DE-SERIE.md`.
 - Biblia de la serie: `SERIES-BIBLE.md` y `saga/bible.json`. Temporada 1: `saga/season-01/OUTLINE.md`.
 - Géneros (una carpeta por género, nunca mezclados): `generos/INDICE-GENEROS.md`.
 - Motor: `engine/perro-1` (inglés) y `engine/perro-2` (español). Sin audios ni videos: esos viven en tu Google Drive.

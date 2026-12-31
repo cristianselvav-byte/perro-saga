@@ -46,7 +46,15 @@ Solo la técnica de los efectos, para NUESTROS magos (en Oddport, cuando el libr
 - Tiempo al revés: cosas rotas que se vuelven a armar solas, con los pedazos volando hacia atrás.
 - Mundo espejo: todo con un brillo de cristal y reflejos que no siguen al personaje.
 
-## Patrones de historia que tomamos de las cuatro (con nuestras palabras)
+## Quinta referencia: peleas pesadas y trajes mecánicos (películas de héroes con armadura)
+Solo la técnica: destrucción, peleas con peso y armaduras que se arman. Nada de sus personajes, trajes ni logos.
+- La armadura se arma sola: piezas que vuelan desde todos lados y se encajan sobre el personaje con clics, chispas y luces que se prenden.
+- Traje gigante: una armadura más grande para el pelea contra algo enorme, que cae del cielo en pedazos y se arma alrededor del primer traje.
+- Golpes con peso: cámara lenta justo antes del golpe, temblor de pantalla, onda de polvo en el piso y el sonido grave un instante después.
+- Destrucción de edificios: paredes que se rompen en bloques, vidrios que vuelan, el edificio que se dobla y cae con polvo.
+- Vuelos: estela de luz de los propulsores y la cámara persiguiendo al personaje entre edificios.
+
+## Patrones de historia que tomamos de las cinco (con nuestras palabras)
 - El don nadie: alguien que nadie toma en serio descubre que es el único que entiende las reglas del juego.
 - Equipo de inadaptados: cada uno con una habilidad rara que al final es clave.
 - La amenaza sube por niveles: primero algo chico y gracioso, después el barrio, después la ciudad entera.
@@ -69,3 +77,7 @@ Solo la técnica de los efectos, para NUESTROS magos (en Oddport, cuando el libr
 12. `rewind`: pedazos que vuelven a armarse hacia atrás.
 13. `astral_glow`: silueta de luz que sale del cuerpo.
 14. `mirror_shimmer`: brillo de cristal y reflejos raros.
+15. `armor_assemble`: piezas que vuelan y se encajan sobre el personaje.
+16. `heavy_impact`: cámara lenta, temblor, onda de polvo y sonido grave.
+17. `building_collapse`: paredes en bloques, vidrios y polvo, el edificio que cae.
+18. `thruster_trail`: estela de propulsores para los vuelos.
