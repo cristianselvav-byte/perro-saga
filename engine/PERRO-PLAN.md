@@ -18,3 +18,4 @@ Copyright line: original characters, effects and designs only. No Marvel, Harry 
 | 10 | Series mode (Perro 1): story bible, recurring cast, seasons, episodes, a big ongoing story with an ending | to do |
 | 12 | Asset library: buildings, cars, boats, planes, cranes, lights, maps, more (original) | to do |
 | 11 | English memes / viral info for Perro 1; Spanish memes, phrases, songs for Perro 2 | first version done; keep updating |
+| 13 | Long-episode render speed (Dec 31 2026): a 20-min episode in the Perro look is ~70 h now (about 3.5 h per minute). Build a fast preset (no light rays or depth blur, lower shadow quality, 720p then upscale), reuse sets between scenes, and render on the Windows PC; measure and report. | to do |

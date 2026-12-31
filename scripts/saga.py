@@ -11,15 +11,41 @@ BANNED = ["harry potter","hogwarts","marvel","avengers","spider-man","spiderman"
 MIN_W, MAX_W, MIN_S, MAX_S = 2500, 3200, 12, 26
 
 def words(ep): return sum(len(TAG.sub("", l["text"]).split()) for s in ep["scenes"] for l in s["lines"])
+def chapters(e):
+    t, starts = 0, {}
+    for sc in e["scenes"]:
+        starts[sc["n"]] = t
+        t += sum(len(plain(l["text"]).split()) for l in sc["lines"]) / 135 * 60
+    return [f"{int(starts[c['scene']]//60)}:{int(starts[c['scene']]%60):02d} {c['title']}" for c in e.get("chapters", []) if c.get("scene") in starts]
+
 def plain(text): return re.sub(r"\s+", " ", TAG.sub("", text)).strip()
 
 def problems(ep, prev):
     p = []
-    for k in ["season","episode","date","title","yt_title","logline","previously","cast","locations","scenes","cliffhanger","continuity"]:
+    for k in ["season","episode","date","title","yt_title","logline","previously","cast","locations","scenes","cliffhanger","continuity","hook","thumbnail","chapters","midpoint"]:
         if k not in ep: p.append(f"missing field '{k}'")
     if p: return p
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", ep["date"]): p.append("date must be YYYY-MM-DD")
     if "#" not in ep["yt_title"]: p.append("yt_title needs hashtags")
+    hw = len(plain(ep["hook"]).split())
+    if not 3 <= hw <= 14: p.append(f"hook has {hw} words; the first spoken line must grab in under 3 seconds (3 to 14 words)")
+    first = plain(ep["scenes"][0]["lines"][0]["text"]) if ep["scenes"] and ep["scenes"][0].get("lines") else ""
+    if plain(ep["hook"]).lower()[:25] not in first.lower(): p.append("the hook must be the first spoken line of scene 1")
+    if len(plain(ep["cliffhanger"]).split()) < 8: p.append("cliffhanger is too short; end on a new question the audience must come back for")
+    th = ep["thumbnail"]
+    if not isinstance(th, dict) or not th.get("text") or len(th["text"].split()) > 4 or not th.get("image"): p.append("thumbnail needs 'image' (one clear picture) and 'text' (4 words max)")
+    ch = ep["chapters"]
+    if not isinstance(ch, list) or len(ch) < 5: p.append("chapters: list at least 5 YouTube chapters ({scene, title}), the first at scene 1")
+    elif ch[0].get("scene") != 1 or any(not c.get("title") for c in ch): p.append("chapters: the first chapter starts at scene 1 and every chapter needs a title")
+    mp = ep["midpoint"]
+    if not isinstance(mp, dict) or not mp.get("question") or not isinstance(mp.get("scene"), int): p.append("midpoint: needs 'scene' and 'question' (the big open question that keeps people past the middle)")
+    elif mp["scene"] > len(ep["scenes"]) * 0.55: p.append("midpoint: the mid-episode cliffhanger must land before about the halfway point")
+    sh = ep.get("shorts", [])
+    if sh:
+        for j, c in enumerate(sh, 1):
+            if not all(c.get(k) for k in ("from_scene","to_scene","hook","title","ending")): p.append(f"short {j}: needs from_scene, to_scene, hook, title, ending")
+            elif "#" not in c["title"]: p.append(f"short {j}: title needs hashtags")
+            elif not (1 <= c["from_scene"] <= c["to_scene"] <= len(ep["scenes"])): p.append(f"short {j}: scene range is wrong")
     w = words(ep)
     if not MIN_W <= w <= MAX_W: p.append(f"{w} spoken words; an episode needs {MIN_W} to {MAX_W} (about 20 minutes)")
     if not MIN_S <= len(ep["scenes"]) <= MAX_S: p.append(f"{len(ep['scenes'])} scenes; use {MIN_S} to {MAX_S}")
@@ -67,7 +93,7 @@ def build(eps):
     for e in eps:
         sc = [{"n": s["n"], "place": s["place"], "time": s["time"], "shot": s["shot"], "music": s["music"], "sfx": s["sfx"], "lines": [[l["who"], l["text"]] for l in s["lines"]]} for s in e["scenes"]]
         data["episodes"].append({"id": f"s{e['season']:02d}e{e['episode']:02d}", "season": e["season"], "episode": e["episode"], "date": e["date"], "title": e["title"], "yt": e["yt_title"],
-                                 "logline": e["logline"], "previously": e["previously"], "cliff": e["cliffhanger"], "words": words(e), "minutes": round(words(e) / 135), "scenes": sc})
+                                 "logline": e["logline"], "previously": e["previously"], "cliff": e["cliffhanger"], "hook": e.get("hook",""), "thumb": e.get("thumbnail",{}), "chapters": chapters(e), "mid": e.get("midpoint",{}), "words": words(e), "minutes": round(words(e) / 135), "scenes": sc})
     open(os.path.join(ROOT, "saga", "data.js"), "w", encoding="utf-8").write("window.SAGA = " + json.dumps(data, ensure_ascii=False) + ";\n")
 
 if __name__ == "__main__":

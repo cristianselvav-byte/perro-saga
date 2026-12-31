@@ -862,5 +862,75 @@
    "Who is the Keeper?",
    "Tomorrow nobody can whisper."
   ]
- }
+ },
+ "hook": "In Oddport... whatever is written in the Rulebook comes TRUE by sunrise.",
+ "thumbnail": {
+  "image": "Oops in pyjamas holding a glowing old book under the stairs, eyes wide, the town's lights going out behind him",
+  "text": "IT WROTE BACK"
+ },
+ "shorts": [
+  {
+   "from_scene": 5,
+   "to_scene": 7,
+   "hook": "He found a book that makes rules REAL.",
+   "title": "The book that writes back 📖 #shorts #story #mystery",
+   "ending": "cut on 'Someone wrote it. Just not anyone in this room.'"
+  },
+  {
+   "from_scene": 8,
+   "to_scene": 9,
+   "hook": "One rule, and cats ran the whole town.",
+   "title": "When cats became mayor 🐱 #shorts #animation #funny",
+   "ending": "cut on the cat-mayor banning water"
+  },
+  {
+   "from_scene": 16,
+   "to_scene": 18,
+   "hook": "He fixed the town with ONE rhyme.",
+   "title": "One rhyme saved the town 😳 #shorts #story #cliffhanger",
+   "ending": "cut on 'Who's the Keeper?'"
+  }
+ ],
+ "midpoint": {
+  "scene": 7,
+  "question": "Nobody in the room wrote the rule. So who is writing in Oops's book?"
+ },
+ "chapters": [
+  {
+   "scene": 1,
+   "title": "The town where rules come true"
+  },
+  {
+   "scene": 3,
+   "title": "A rumour at school"
+  },
+  {
+   "scene": 5,
+   "title": "The door under the stairs"
+  },
+  {
+   "scene": 8,
+   "title": "Cats in charge"
+  },
+  {
+   "scene": 11,
+   "title": "Juno finds out"
+  },
+  {
+   "scene": 12,
+   "title": "The man with no mouth"
+  },
+  {
+   "scene": 15,
+   "title": "Juno's workshop"
+  },
+  {
+   "scene": 16,
+   "title": "The rhyme"
+  },
+  {
+   "scene": 18,
+   "title": "Who is the Keeper?"
+  }
+ ]
 }

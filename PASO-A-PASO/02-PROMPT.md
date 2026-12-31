@@ -12,7 +12,7 @@ If you cannot open files (for example in a chat):
 - Answer with ONE JSON object only, in this format:
   {"season":1,"episode":N,"date":"YYYY-MM-DD","title":"...","yt_title":"... #shorts #story #mystery","logline":"...","previously":"recap of the whole story so far","cast":["oops","bea",...],"locations":["lighthouse",...],
    "scenes":[{"n":1,"place":"lighthouse","time":"dawn","shot":"reveal_rise ...","music":"...","sfx":["...","..."],"lines":[{"who":"narrator","text":"[mysterious, quiet] ..."},{"who":"bea","text":"[warm, gentle] ..."}]}],
-   "cliffhanger":"...","continuity":{"new_facts":["..."],"open_threads":["..."]}}
+   "hook":"the first spoken line, 3-14 words","midpoint":{"scene":7,"question":"..."},"thumbnail":{"image":"...","text":"MAX 4 WORDS"},"chapters":[{"scene":1,"title":"..."},{"scene":4,"title":"..."}],"shorts":[{"from_scene":5,"to_scene":7,"hook":"...","title":"... #shorts","ending":"..."}],"cliffhanger":"...","continuity":{"new_facts":["..."],"open_threads":["..."]}}
 
 Rules for every episode:
 1. 2500 to 3200 spoken words, 12 to 26 scenes, built like this: cold open with the new rule, ordinary world with a planted clue, the rule hits the town (three funny consequences), investigation in two places, a midpoint turn, the rhyming rule that undoes it (the hero's flaw makes it work), a quiet heart moment, and a cliffhanger.
@@ -23,4 +23,5 @@ Rules for every episode:
 6. Original only: no names, costumes, logos or plots from existing films, series, comics, games or anime. No gore, romance or swearing.
 7. If today's outline turns the town into another genre (a western day, a pirate day...), use only that genre's rules from generos/<genre>/GENERO.md. Never blend genres.
 8. The yt_title must be a viral idea with hashtags.
+9. Goal: millions of views on the full 20-minute episode. Hook in the first line (the world's strange rule, said as a fact), a twist or open question every 2-3 minutes, a big reveal before the halfway point (midpoint), and a final cliffhanger that only tomorrow's episode answers. Give at least 5 YouTube chapters, a thumbnail idea (one clear image, 4 words max) and, optionally, 3 Shorts cut-downs.
 ```

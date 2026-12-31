@@ -82,7 +82,10 @@ function show(id){
    <div class="meta">Temporada ${cur.season} · Capítulo ${cur.episode} · ${cur.date} · ${cur.words} palabras · unos ${cur.minutes} min</div>
    <h2>${esc(cur.title)}</h2><div class="yt">${esc(cur.yt)}</div><p>${esc(cur.logline)}</p>
    ${cur.previously ? `<div class="prev"><b>Antes en la saga:</b> ${esc(cur.previously)}</div>` : ""}
-   <div class="tools"><button id="cpV">Copiar para ElevenLabs</button><button id="cpT">Copiar guion completo</button><button id="cpP">Copiar sin emociones</button><button id="tg">${plain ? "Mostrar emociones" : "Ocultar emociones"}</button><button id="rd">${read[cur.id] ? "Marcado como leído ✓" : "Marcar como leído"}</button></div>
+   ${cur.hook ? `<div class="prev"><b>Gancho (primeros segundos):</b> ${esc(cur.hook)}</div>` : ""}
+   ${cur.mid && cur.mid.question ? `<div class="prev"><b>Gancho de la mitad (escena ${cur.mid.scene}):</b> ${esc(cur.mid.question)}</div>` : ""}
+   ${cur.thumb && cur.thumb.text ? `<div class="prev"><b>Miniatura:</b> ${esc(cur.thumb.image)} · texto: <b>${esc(cur.thumb.text)}</b></div>` : ""}
+   <div class="tools"><button id="cpV">Copiar para ElevenLabs</button><button id="cpT">Copiar guion completo</button><button id="cpP">Copiar sin emociones</button><button id="tg">${plain ? "Mostrar emociones" : "Ocultar emociones"}</button><button id="cpC">Copiar capítulos para YouTube</button><button id="rd">${read[cur.id] ? "Marcado como leído ✓" : "Marcar como leído"}</button></div>
    ${cur.scenes.map((s, i) => `<section class="scene" style="animation-delay:${Math.min(i, 8) * 60}ms"><h3><span>Escena ${s.n} · ${esc(s.place)} · ${esc(s.time)}</span><button data-cp="${s.n}">Copiar escena</button></h3><div class="shot">🎬 ${esc(s.shot)} · 🎵 ${esc(s.music)} · 🔊 ${esc(s.sfx.join(", "))}</div>
      ${s.lines.map(([w, t]) => `<p class="line ${w}"><span class="who">${esc(name(w))}</span>${tagged(t)}</p>`).join("")}</section>`).join("")}
    <div class="cliff">Gancho para mañana: ${esc(cur.cliff)}</div></article>`;
@@ -96,6 +99,7 @@ document.addEventListener("click", e => {
   else if (b.id === "cpV") copy(text(cur, "voice"));
   else if (b.id === "cpT") copy(text(cur, "full"));
   else if (b.id === "cpP") copy(text(cur, "plain"));
+  else if (b.id === "cpC") copy((cur.yt || "") + "\n\n" + (cur.chapters || []).join("\n"));
   else if (b.id === "tg") { plain = !plain; store.set("perro-plain", plain); show(cur.id); }
   else if (b.id === "rd") { read[cur.id] = !read[cur.id]; store.set("perro-read", read); show(cur.id); }
 });
