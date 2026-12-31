@@ -1,5 +1,7 @@
 # perro-saga
 
+> La saga se hace solo con el motor Perro, nunca con Lechita 1.5 (decisión de Cristhian, 31 de diciembre de 2026). La velocidad de render es lo primero que se mejora en el motor.
+
 **Perro**: el motor de videos animados (versión experimental de Lechita) y **Perro 1**: la saga *The Rulebook of Oddport*, un capítulo de 20 minutos por día, en inglés.
 
 - Página de capítulos: `index.html` (abrila con doble clic, o activá GitHub Pages: `PASO-A-PASO/05-ACTIVAR-LA-PAGINA.md`).
