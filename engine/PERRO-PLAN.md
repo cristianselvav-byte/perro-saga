@@ -19,3 +19,4 @@ Copyright line: original characters, effects and designs only. No Marvel, Harry 
 | 12 | Asset library: buildings, cars, boats, planes, cranes, lights, maps, more (original) | to do |
 | 11 | English memes / viral info for Perro 1; Spanish memes, phrases, songs for Perro 2 | first version done; keep updating |
 | 13 | Long-episode render speed (Dec 31 2026): a 20-min episode in the Perro look is ~70 h now (about 3.5 h per minute). Build a fast preset (no light rays or depth blur, lower shadow quality, 720p then upscale), reuse sets between scenes, and render on the Windows PC; measure and report. | to do |
+| 14 | Bright video-game world look (his reference, Dec 31): glossy materials, stronger rim light, "pop" game effects, world-rewrite ripple, background crowds, flying camera. Spec in references/referencias-visuales.md. | to do |
