@@ -37,7 +37,16 @@ Una película donde criaturas de videojuegos viejos atacan una ciudad real (otra
 - Disparos de arcade: rayos de luz con sonido de juego, explosiones de partículas de colores, puntos que saltan cuando se gana.
 - Música retro de sintetizador mezclada con orquesta en los momentos grandes.
 
-## Patrones de historia que tomamos de las tres (con nuestras palabras)
+## Cuarta referencia: la magia que dobla el mundo (películas de un hechicero de cómic)
+Solo la técnica de los efectos, para NUESTROS magos (en Oddport, cuando el libro reescribe el pueblo). Nada de sus personajes, símbolos, capas ni trajes.
+- El mundo se dobla: calles y edificios que se pliegan como papel, se repiten como caleidoscopio y giran sobre sí mismos.
+- Portales de chispas: un anillo de chispas naranjas que gira y deja ver otro lugar adentro.
+- Círculos y escudos de luz: figuras geométricas brillantes que se arman en el aire alrededor de las manos.
+- El cuerpo de luz: el espíritu del personaje sale del cuerpo como una silueta transparente y brillante.
+- Tiempo al revés: cosas rotas que se vuelven a armar solas, con los pedazos volando hacia atrás.
+- Mundo espejo: todo con un brillo de cristal y reflejos que no siguen al personaje.
+
+## Patrones de historia que tomamos de las cuatro (con nuestras palabras)
 - El don nadie: alguien que nadie toma en serio descubre que es el único que entiende las reglas del juego.
 - Equipo de inadaptados: cada uno con una habilidad rara que al final es clave.
 - La amenaza sube por niveles: primero algo chico y gracioso, después el barrio, después la ciudad entera.
@@ -54,3 +63,9 @@ Una película donde criaturas de videojuegos viejos atacan una ciudad real (otra
 6. `color_burst`: explosión de partículas de colores.
 7. `neon_rim`: borde de luz neón en los personajes y más brillo (bloom).
 8. `drone_fly`: cámara que vuela entre los efectos y los edificios.
+9. `world_fold`: el mundo se dobla y se repite como caleidoscopio.
+10. `spark_portal`: anillo de chispas que gira y muestra otro lugar.
+11. `spell_circle`: círculos y escudos de luz geométricos.
+12. `rewind`: pedazos que vuelven a armarse hacia atrás.
+13. `astral_glow`: silueta de luz que sale del cuerpo.
+14. `mirror_shimmer`: brillo de cristal y reflejos raros.
