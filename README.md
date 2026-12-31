@@ -4,6 +4,7 @@
 
 - Página de capítulos: `index.html` (abrila con doble clic, o activá GitHub Pages: `PASO-A-PASO/05-ACTIVAR-LA-PAGINA.md`).
 - Para que Codex o Grok escriban el capítulo del día: `PASO-A-PASO/`.
+- Miniaturas listas para subir: `THUMBNAILS.md` (las del capítulo 1 están en `saga/season-01/thumbs/s01e01/`).
 - Look que buscamos (mundo de videojuego brillante): `REFERENCIAS-VISUALES.md`.
 - Cómo hacerlo viral (capítulos de 20 minutos): `VIRALIDAD.md`.
 - Biblia de la serie: `SERIES-BIBLE.md` y `saga/bible.json`. Temporada 1: `saga/season-01/OUTLINE.md`.

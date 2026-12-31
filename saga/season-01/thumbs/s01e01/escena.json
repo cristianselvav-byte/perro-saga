@@ -1,0 +1,139 @@
+{
+ "cast": {
+  "oops": {
+   "skin": "#e0aa80",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#e8b040"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "stripes",
+     "color": "#3a6ad8",
+     "color2": "#bcd4ff",
+     "bands": 4
+    },
+    "sleeves": {
+     "color": "#3a6ad8",
+     "length": 0.95
+    },
+    "legs": {
+     "color": "#3a6ad8",
+     "length": 1.0,
+     "shoes": "#f2f0ee"
+    }
+   }
+  },
+  "sombra": {
+   "skin": "#3c3c56",
+   "hair": {
+    "style": "spikyTop",
+    "color": "#1c1c2a"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "plain",
+     "color": "#24243a"
+    },
+    "sleeves": {
+     "color": "#24243a",
+     "length": 0.4
+    },
+    "legs": {
+     "color": "#1e1e30",
+     "length": 0.6,
+     "shoes": "#141420"
+    }
+   }
+  },
+  "abuela": {
+   "skin": "#c08a60",
+   "hair": {
+    "style": "bun",
+    "color": "#d8d8dc"
+   },
+   "outfit": {
+    "torso": {
+     "kind": "coat",
+     "color": "#8a5bb0",
+     "trim": "#f0e2c0"
+    },
+    "sleeves": {
+     "color": "#8a5bb0"
+    },
+    "legs": {
+     "color": "#4a3a50",
+     "shoes": "#2a2020"
+    }
+   }
+  }
+ },
+ "style": "perro",
+ "set": "calle",
+ "setParams": {
+  "lit": 0.9
+ },
+ "look": "DUSK_MAGENTA",
+ "hero": {
+  "character": "oops",
+  "face": "hollowShock",
+  "clip": "armsUp",
+  "at": 12
+ },
+ "others": [
+  {
+   "character": "sombra",
+   "face": "deadpan",
+   "pos": [
+    1.6,
+    -1.8
+   ]
+  },
+  {
+   "character": "abuela",
+   "face": "worried",
+   "pos": [
+    -1.9,
+    -3.5
+   ]
+  }
+ ],
+ "props": [
+  {
+   "shape": "box",
+   "pos": [
+    0.0,
+    2.9,
+    1.3
+   ],
+   "size": [
+    1.3,
+    0.1,
+    0.95
+   ],
+   "color": "#ffd84a",
+   "glow": 1.6,
+   "rotX": -55
+  },
+  {
+   "shape": "box",
+   "pos": [
+    0.0,
+    2.86,
+    1.32
+   ],
+   "size": [
+    0.06,
+    0.14,
+    0.97
+   ],
+   "color": "#7a3a1a",
+   "rotX": -55
+  }
+ ],
+ "texts": [
+  "IT WROTE BACK",
+  "WHO WROTE THIS?",
+  "DON'T OPEN IT"
+ ]
+}

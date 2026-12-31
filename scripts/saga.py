@@ -11,6 +11,10 @@ BANNED = ["harry potter","hogwarts","marvel","avengers","spider-man","spiderman"
 MIN_W, MAX_W, MIN_S, MAX_S = 2500, 3200, 12, 26
 
 def words(ep): return sum(len(TAG.sub("", l["text"]).split()) for s in ep["scenes"] for l in s["lines"])
+def thumbs(e):
+    d = os.path.join(ROOT, "saga", f"season-{e['season']:02d}", "thumbs", f"s{e['season']:02d}e{e['episode']:02d}")
+    return [f"saga/season-{e['season']:02d}/thumbs/s{e['season']:02d}e{e['episode']:02d}/{f}" for f in sorted(os.listdir(d)) if f.endswith((".png", ".jpg"))] if os.path.isdir(d) else []
+
 def chapters(e):
     t, starts = 0, {}
     for sc in e["scenes"]:
@@ -34,6 +38,7 @@ def problems(ep, prev):
     if len(plain(ep["cliffhanger"]).split()) < 8: p.append("cliffhanger is too short; end on a new question the audience must come back for")
     th = ep["thumbnail"]
     if not isinstance(th, dict) or not th.get("text") or len(th["text"].split()) > 4 or not th.get("image"): p.append("thumbnail needs 'image' (one clear picture) and 'text' (4 words max)")
+    elif not isinstance(th.get("variants"), list) or not 2 <= len(th["variants"]) <= 3 or any(len(v.split()) > 4 for v in th["variants"]): p.append("thumbnail needs 'variants': 2 or 3 texts of 4 words max (the engine makes one picture per text)")
     ch = ep["chapters"]
     if not isinstance(ch, list) or len(ch) < 5: p.append("chapters: list at least 5 YouTube chapters ({scene, title}), the first at scene 1")
     elif ch[0].get("scene") != 1 or any(not c.get("title") for c in ch): p.append("chapters: the first chapter starts at scene 1 and every chapter needs a title")
@@ -93,7 +98,7 @@ def build(eps):
     for e in eps:
         sc = [{"n": s["n"], "place": s["place"], "time": s["time"], "shot": s["shot"], "music": s["music"], "sfx": s["sfx"], "lines": [[l["who"], l["text"]] for l in s["lines"]]} for s in e["scenes"]]
         data["episodes"].append({"id": f"s{e['season']:02d}e{e['episode']:02d}", "season": e["season"], "episode": e["episode"], "date": e["date"], "title": e["title"], "yt": e["yt_title"],
-                                 "logline": e["logline"], "previously": e["previously"], "cliff": e["cliffhanger"], "hook": e.get("hook",""), "thumb": e.get("thumbnail",{}), "chapters": chapters(e), "mid": e.get("midpoint",{}), "words": words(e), "minutes": round(words(e) / 135), "scenes": sc})
+                                 "logline": e["logline"], "previously": e["previously"], "cliff": e["cliffhanger"], "hook": e.get("hook",""), "thumb": e.get("thumbnail",{}), "thumbs": thumbs(e), "chapters": chapters(e), "mid": e.get("midpoint",{}), "words": words(e), "minutes": round(words(e) / 135), "scenes": sc})
     open(os.path.join(ROOT, "saga", "data.js"), "w", encoding="utf-8").write("window.SAGA = " + json.dumps(data, ensure_ascii=False) + ";\n")
 
 if __name__ == "__main__":

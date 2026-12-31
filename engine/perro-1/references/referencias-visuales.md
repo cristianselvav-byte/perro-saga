@@ -28,3 +28,29 @@ Cristhian puso como referencia de lo que espera ver dos películas sobre videoju
 - Efecto "el mundo se reescribe": ondas y partículas cuando cambia una regla.
 - Multitudes de fondo con acciones simples en bucle.
 - Cámara voladora con trayectorias suaves entre puntos.
+
+## Tercera referencia: la invasión de criaturas tipo arcade
+Una película donde criaturas de videojuegos viejos atacan una ciudad real (otra vez: solo el estilo, sin sus criaturas ni sus escenas).
+- Destrucción en cuadritos: cuando algo es golpeado, no se rompe en pedazos normales, se deshace en cubos de color que caen y rebotan, y a veces se vuelven a armar.
+- Paleta arcade: colores puros y brillantes (amarillo, magenta, cian, verde lima) que brillan de noche sobre una ciudad más gris.
+- Escala enorme: tomas muy abiertas de la ciudad con la criatura gigante, y después cortes rápidos a la gente corriendo y al héroe.
+- Disparos de arcade: rayos de luz con sonido de juego, explosiones de partículas de colores, puntos que saltan cuando se gana.
+- Música retro de sintetizador mezclada con orquesta en los momentos grandes.
+
+## Patrones de historia que tomamos de las tres (con nuestras palabras)
+- El don nadie: alguien que nadie toma en serio descubre que es el único que entiende las reglas del juego.
+- Equipo de inadaptados: cada uno con una habilidad rara que al final es clave.
+- La amenaza sube por niveles: primero algo chico y gracioso, después el barrio, después la ciudad entera.
+- Revelación a la mitad: el que parecía el malo tiene una razón, o el mundo no es lo que creíamos.
+- Gran batalla final con todos los personajes juntos y una idea ingeniosa, no solo fuerza.
+- Chistes en medio del peligro y cameos de nuestros propios personajes de otras historias.
+
+## Paquete de efectos que viene al motor (en orden)
+1. `pixel_shatter`: un objeto se rompe en cubos de color con física (caen, rebotan) y puede volver a armarse.
+2. `glitch`: la imagen se corta en franjas, se separan los colores y aparecen líneas como de pantalla vieja.
+3. `hud_pop`: números, corazones, barras de vida y monedas que saltan sobre la escena.
+4. `world_build`: una cuadrícula de luz que se convierte en el mundo alrededor del personaje.
+5. `arcade_shot`: rayos de luz de colores con estela y chispas al pegar.
+6. `color_burst`: explosión de partículas de colores.
+7. `neon_rim`: borde de luz neón en los personajes y más brillo (bloom).
+8. `drone_fly`: cámara que vuela entre los efectos y los edificios.

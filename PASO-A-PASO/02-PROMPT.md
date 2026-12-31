@@ -12,7 +12,7 @@ If you cannot open files (for example in a chat):
 - Answer with ONE JSON object only, in this format:
   {"season":1,"episode":N,"date":"YYYY-MM-DD","title":"...","yt_title":"... #shorts #story #mystery","logline":"...","previously":"recap of the whole story so far","cast":["oops","bea",...],"locations":["lighthouse",...],
    "scenes":[{"n":1,"place":"lighthouse","time":"dawn","shot":"reveal_rise ...","music":"...","sfx":["...","..."],"lines":[{"who":"narrator","text":"[mysterious, quiet] ..."},{"who":"bea","text":"[warm, gentle] ..."}]}],
-   "hook":"the first spoken line, 3-14 words","midpoint":{"scene":7,"question":"..."},"thumbnail":{"image":"...","text":"MAX 4 WORDS"},"chapters":[{"scene":1,"title":"..."},{"scene":4,"title":"..."}],"shorts":[{"from_scene":5,"to_scene":7,"hook":"...","title":"... #shorts","ending":"..."}],"cliffhanger":"...","continuity":{"new_facts":["..."],"open_threads":["..."]}}
+   "hook":"the first spoken line, 3-14 words","midpoint":{"scene":7,"question":"..."},"thumbnail":{"image":"one clear picture: hero with an exaggerated face + the strange thing","text":"MAX 4 WORDS","variants":["MAX 4 WORDS","OTHER 4 WORDS","THIRD ONE"]},"chapters":[{"scene":1,"title":"..."},{"scene":4,"title":"..."}],"shorts":[{"from_scene":5,"to_scene":7,"hook":"...","title":"... #shorts","ending":"..."}],"cliffhanger":"...","continuity":{"new_facts":["..."],"open_threads":["..."]}}
 
 Rules for every episode:
 1. 2500 to 3200 spoken words, 12 to 26 scenes, built like this: cold open with the new rule, ordinary world with a planted clue, the rule hits the town (three funny consequences), investigation in two places, a midpoint turn, the rhyming rule that undoes it (the hero's flaw makes it work), a quiet heart moment, and a cliffhanger.

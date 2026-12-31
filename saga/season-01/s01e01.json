@@ -865,8 +865,14 @@
  },
  "hook": "In Oddport... whatever is written in the Rulebook comes TRUE by sunrise.",
  "thumbnail": {
-  "image": "Oops in pyjamas holding a glowing old book under the stairs, eyes wide, the town's lights going out behind him",
-  "text": "IT WROTE BACK"
+  "image": "Oops in striped pyjamas, arms up in shock, holding a glowing open book; Grandma Bea and Shade behind him on a dusk street",
+  "text": "IT WROTE BACK",
+  "variants": [
+   "IT WROTE BACK",
+   "WHO WROTE THIS?",
+   "DON'T OPEN IT"
+  ],
+  "scene": "thumbs/s01e01/escena.json"
  },
  "shorts": [
   {

@@ -4,6 +4,7 @@ Elegí UNA carpeta por capítulo según el tema del día, y usá solo sus reglas
 
 | Si el tema del día es... | Carpeta |
 |---|---|
+| Invasión arcade: criaturas de videojuego viejo atacan la ciudad, destrucción en cubitos | `generos/invasion-arcade/` |
 | Fantasía y misterio (escuela de magia, criaturas): a hidden world inside the ordinary one | `generos/fantasia-misterio/` |
 | Criaturas y hombres lobo (misterio de pueblo): a small town with a secret at full moon | `generos/criaturas-lobos/` |
 | Oeste (vaqueros, pueblos de frontera): a lonely town, a stranger arrives, a showdown at noon | `generos/oeste/` |
