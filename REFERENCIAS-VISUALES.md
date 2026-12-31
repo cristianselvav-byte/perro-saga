@@ -53,6 +53,7 @@ Solo la técnica: destrucción, peleas con peso y armaduras que se arman. Nada d
 - Golpes con peso: cámara lenta justo antes del golpe, temblor de pantalla, onda de polvo en el piso y el sonido grave un instante después.
 - Destrucción de edificios: paredes que se rompen en bloques, vidrios que vuelan, el edificio que se dobla y cae con polvo.
 - Vuelos: estela de luz de los propulsores y la cámara persiguiendo al personaje entre edificios.
+- Detalle de la armadura (lo que más le gustó): placas que se deslizan una sobre otra en capas, bisagras y pistones que se ven moverse, líneas finas entre paneles, un núcleo de luz en el pecho que se prende primero y "despierta" al traje, visores que se cierran con un clic, y piezas que giran antes de encajar. En Perro: armaduras propias hechas de piezas con nombre (casco, pecho, hombros, brazos, piernas) que el motor anima por orden, con chispas y un sonido metálico por pieza.
 
 ## Patrones de historia que tomamos de las cinco (con nuestras palabras)
 - El don nadie: alguien que nadie toma en serio descubre que es el único que entiende las reglas del juego.
