@@ -123,7 +123,8 @@ export const perroLook = (look: LookPreset): LookPreset => {
   const c = cineLook(look), night = isNight(look), outdoor = look.sky.cloudCover > 0 || look.lights.key.from[1] < 0.9;
   const p = look.post, l = look.lights;
   const lens = { grain: night ? 0.022 : 0.012, chroma: 1.6, sharp: night ? 0.25 : 0.5 };
-  if (night) return { ...c, post: { ...c.post, rays: undefined, lens } };
+  const dofO = (p as { dofOverride?: { aperture: number; maxblur: number } }).dofOverride;
+  if (night) return { ...c, post: { ...c.post, rays: undefined, lens, ...(dofO ? { dof: dofO } : {}) } };
   return {
     ...c,
     sky: outdoor ? { ...c.sky, cloudCover: Math.max(c.sky.cloudCover, 0.32), cloudLight: "#ffffff" } : c.sky,
@@ -147,7 +148,7 @@ export const perroLook = (look: LookPreset): LookPreset => {
         gamma: p.grade.gamma,
         vignette: 0.22,
       },
-      dof: { aperture: 0.0009, maxblur: 0.0045 },
+      dof: dofO ?? { aperture: 0.0009, maxblur: 0.0045 },
       rays: { strength: 0.45, decay: 0.955, density: 0.9, threshold: 0.8 },
       lens,
     },

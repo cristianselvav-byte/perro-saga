@@ -23,7 +23,7 @@ export const characterDef = z.object({
   /** Perro: accessories (cape, wizardHat, crown, helmet, beard, mustache, glasses, topHat, tricorn, laurel, headband, armor, scarf, eyeMask) */
   extras: z.array(z.object({ kind: z.enum(["cape", "wizardHat", "crown", "helmet", "beard", "mustache", "glasses", "topHat", "tricorn", "laurel", "headband", "armor", "scarf", "eyeMask"]), color: hex.optional(), color2: hex.optional() }).strict()).optional(),
   /** Perro: draw this character as a creature instead of a person (see creatures.ts) */
-  body: z.enum(["blocky", "toon"]).optional(),
+  body: z.enum(["blocky", "toon", "film"]).optional(),
   creature: z.object({ kind: z.string(), color: hex.optional(), color2: hex.optional(), scale: z.number().min(0.2).max(6).optional() }).strict().optional(),
 }).strict();
 

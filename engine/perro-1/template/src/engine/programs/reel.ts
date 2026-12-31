@@ -52,7 +52,9 @@ type Built = { stage: Stage; spec: ShotSpec; start: number; update: (local: numb
 const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST: ReturnType<typeof castFile.parse>, cine = false, perro = false): Built => {
   const scene = new THREE.Scene();
   const camera = e.makeCamera(spec.camera.fov ?? 47);
-  const raw = { ...looks.get(spec.look), ...(spec.lookOverrides as object | undefined) } as ReturnType<typeof looks.get>;
+  const base = looks.get(spec.look), ov = (spec.lookOverrides ?? {}) as Record<string, object | undefined>;
+  // overrides merge one level deep, so a shot can change one post or light setting without restating the rest
+  const raw = { ...base, ...ov, post: { ...base.post, ...(ov.post ?? {}) }, lights: { ...base.lights, ...(ov.lights ?? {}) } } as ReturnType<typeof looks.get>;
   const look = perro ? perroLook(raw) : cine ? cineLook(raw) : raw;
   const focus = spec.actors[0] ? new THREE.Vector3(spec.actors[0].pos[0], 2, spec.actors[0].pos[1]) : new THREE.Vector3(0, 2, 0);
   applyLook(scene, look, spec.shadow ? new THREE.Vector3(...spec.shadow.focus) : focus, spec.shadow?.extent ?? 14);
@@ -177,6 +179,7 @@ programs.add("reel", (e, props) => {
   const perro = (file.style ?? "perro") === "perro";
   const cine = file.style !== "clasico";
   avatarStyle.cine = cine;
+  avatarStyle.film = perro; // Perro: no blocky people, the film body is the default
   const starts: number[] = [];
   let total = 0;
   for (const s of file.shots) { starts.push(total); total += s.frames; }

@@ -10,6 +10,7 @@ import { faceKey, type FaceOpts } from "./faces";
 import { buildHair } from "./hair";
 import { bodyExtras, headExtras } from "./extras";
 import { buildCreature, type CreatureRig } from "./creatures";
+import { buildFilm } from "./film";
 import { armSide, headTexture, legSide, torsoFront, torsoSide } from "./outfits";
 
 const HEAD_PROFILE: [number, number][] = [[0, 0], [0.36, 0], [0.52, 0.06], [0.59, 0.18], [0.6, 0.3], [0.6, 0.92], [0.57, 1.06], [0.48, 1.16], [0.32, 1.2], [0, 1.2]];
@@ -31,7 +32,7 @@ const ROUGH = 0.85; // avatars are matte: no visible specular in the reference
 const LIMB_C = new RoundedBoxGeometry(0.97, 2, 0.97, 6, 0.3);
 const LEG_C = new RoundedBoxGeometry(0.965, 2, 0.98, 6, 0.26);
 const TORSO_C = new RoundedBoxGeometry(2, 2.02, 1, 6, 0.34);
-export const avatarStyle = { cine: false };
+export const avatarStyle = { cine: false, film: false };
 // Perro "toon" body: same rig, softer cartoon shapes (capsule limbs, round torso, bigger head, round hands and shoes)
 const LIMB_T = new RoundedBoxGeometry(0.78, 2, 0.78, 8, 0.38);
 const LEG_T = new RoundedBoxGeometry(0.82, 2, 0.84, 8, 0.4);
@@ -48,6 +49,7 @@ export class Avatar {
   private headMat: THREE.MeshStandardMaterial;
   private expression = "";
   private creature?: CreatureRig;
+  private film?: { set: (name: string, o?: FaceOpts) => void };
 
   constructor(readonly def: CharacterDef, expression = "neutralTalk") {
     const { skin, outfit } = def;
@@ -59,6 +61,16 @@ export class Avatar {
       return;
     }
     const shadow = (m: THREE.Mesh) => { m.castShadow = true; m.receiveShadow = true; return m; };
+    if (def.body === "film" || (avatarStyle.film && !def.body)) { // Perro: rounded animated-film body with a 3D face
+      this.headMat = mat({});
+      this.head.position.set(0, 3.96, 0);
+      this.film = buildFilm(def, { lean: this.lean, head: this.head, shoulder: this.shoulder, hip: this.hip });
+      for (const s of ["L", "R"] as const) { this.shoulder[s].position.set((s === "L" ? 1 : -1) * 1, 3.85, 0); this.shoulder[s].rotation.order = "ZXY"; this.hip[s].position.set((s === "L" ? 1 : -1) * 0.5, 2, 0); this.lean.add(this.shoulder[s], this.hip[s]); }
+      if (def.extras?.length) { this.head.add(headExtras(def.extras)); this.lean.add(bodyExtras(def.extras)); }
+      this.lean.add(this.head);
+      this.setExpression(expression);
+      return;
+    }
 
     // torso material order: +x, -x, +y, -y, +z (front), -z
     const side = mat({ map: torsoSide(outfit.torso) }), top = mat({ color: outfit.torso.color });
@@ -106,6 +118,7 @@ export class Avatar {
   setExpression(name: string, opts?: FaceOpts) {
     if (this.creature) return;
     const key = faceKey(name, opts);
+    if (this.film) { if (key !== this.expression) { this.expression = key; this.film.set(name, opts); } return; }
     if (key === this.expression) return;
     this.expression = key;
     this.headMat.map = headTexture(this.def.skin, name, opts);
