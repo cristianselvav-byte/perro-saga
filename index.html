@@ -52,7 +52,7 @@ h2{font:800 clamp(26px,4vw,38px)/1.1 'Baloo 2',sans-serif;margin:4px 0}
 <div id="view"></div>
 </main>
 <div class="toast" id="toast">Copiado</div>
-<script src="saga/data.js?v=1798709791"></script>
+<script src="saga/data.js?v=1798709909"></script>
 <script>{
 const S = window.SAGA || {bible:{title:"Perro saga",logline:"",seasons:[]},cast:{},episodes:[]};
 const $ = id => document.getElementById(id);
@@ -90,7 +90,7 @@ function show(id){
    ${cur.previously ? `<div class="prev"><b>Antes en la saga:</b> ${esc(cur.previously)}</div>` : ""}
    ${cur.hook ? `<div class="prev"><b>Gancho (primeros segundos):</b> ${esc(cur.hook)}</div>` : ""}
    ${cur.mid && cur.mid.question ? `<div class="prev"><b>Gancho de la mitad (escena ${cur.mid.scene}):</b> ${esc(cur.mid.question)}</div>` : ""}
-   ${cur.thumb && cur.thumb.text ? `<div class="prev"><b>Miniatura:</b> ${esc(cur.thumb.image)} · textos: <b>${esc((cur.thumb.variants || [cur.thumb.text]).join(" / "))}</b>${(cur.thumbs || []).length ? `<div class="thumbs">${cur.thumbs.map(t => `<a href="${t}" download><img src="${t}" alt="miniatura" loading="lazy"></a>`).join("")}</div><small>Tocá una para descargarla: las anchas son para el video, las altas para Shorts.</small>` : ""}</div>` : ""}
+   ${cur.thumb && cur.thumb.text ? `<div class="prev"><b>Miniatura:</b> ${esc(cur.thumb.image)} · textos: <b>${esc((cur.thumb.variants || [cur.thumb.text]).join(" / "))}</b>${(cur.thumbs || []).length ? `<div class="thumbs">${cur.thumbs.map(t => `<a href="${t}" download><img src="${t}" alt="miniatura" loading="lazy"></a>`).join("")}</div><small>Tocá una para descargarla: las anchas son para el video, las altas para Shorts.</small>` : `<div class="thumbs"><small>Miniatura en camino: se hace con los personajes nuevos de Perro.</small></div>`}</div>` : ""}
    <div class="prev"><b>Cómo leer el guion:</b> el nombre en gris (NARRADOR, OOPS...) dice quién habla y no se copia. Lo que va entre [corchetes] es cómo decirlo, por ejemplo [whispers] es susurrando o [sighs] es un suspiro: ElevenLabs lo entiende y no lo lee en voz alta. "Copiar escena" y "Copiar para ElevenLabs" copian solo lo que se dice, con esas marcas, sin nombres ni música. Si grabás con una voz distinta por personaje, usá "Copiar guion completo", que trae los nombres.</div>
    ${castPanel(cur)}
    <div class="tools"><button id="cpV">Copiar para ElevenLabs</button><button id="cpT">Copiar guion completo</button><button id="cpP">Copiar sin emociones</button><button id="tg">${plain ? "Mostrar emociones" : "Ocultar emociones"}</button><button id="cpC">Copiar capítulos para YouTube</button><button id="rd">${read[cur.id] ? "Marcado como leído ✓" : "Marcar como leído"}</button></div>
