@@ -94,7 +94,7 @@ def episodes():
     return sorted(eps, key=lambda e: (e["season"], e["episode"]))
 
 def build(eps):
-    data = {"bible": {k: BIBLE[k] for k in ["title","logline","seasons"]}, "cast": {k: v["name"] for k, v in BIBLE["cast"].items()}, "episodes": []}
+    data = {"bible": {k: BIBLE[k] for k in ["title","logline","seasons"]}, "cast": {k: v["name"] for k, v in BIBLE["cast"].items()}, "voices": {**{k: v.get("elevenlabs", v.get("voice", "")) for k, v in BIBLE["cast"].items()}, "narrator": BIBLE.get("narrator", {}).get("elevenlabs", "")}, "episodes": []}
     for e in eps:
         sc = [{"n": s["n"], "place": s["place"], "time": s["time"], "shot": s["shot"], "music": s["music"], "sfx": s["sfx"], "lines": [[l["who"], l["text"]] for l in s["lines"]]} for s in e["scenes"]]
         data["episodes"].append({"id": f"s{e['season']:02d}e{e['episode']:02d}", "season": e["season"], "episode": e["episode"], "date": e["date"], "title": e["title"], "yt": e["yt_title"],
