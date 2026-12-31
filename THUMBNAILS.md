@@ -1,5 +1,7 @@
 # Miniaturas de Perro (listas para subir)
 
+> **Regla principal de Perro (Cristhian, 31 de diciembre de 2026):** Perro es completamente aparte del estilo Roblox de Lechita y Panchito. Nada de personajes, cabezas o cosas de cubos. Perro tiene su propio look de película animada en 3D: personajes redondos y detallados, con ojos, manos y ropa de película, como en las referencias (`REFERENCIAS-VISUALES.md`). Las miniaturas se hacen con el mismo motor y las mismas gráficas que su video.
+
 Cada capítulo sale con 3 miniaturas para el video de 20 minutos (1280x720) y 3 para Shorts (1080x1920), en JPG de menos de 2 MB, como pide YouTube.
 
 ## Cómo se hacen

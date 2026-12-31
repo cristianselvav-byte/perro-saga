@@ -3,6 +3,9 @@ name: perro-2
 description: 'Perro 2: cortos narrados en español con muñecos de bloques, look de cine, sonidos gratis y memes, frases y sonidos virales en español, además de las historias de Nicaragua. Usar si dice "perro 2" o pide un video en español con el estilo nuevo; no para inglés (eso es Perro 1) ni para Lechita 1.5.'
 ---
 
+> **Regla principal de Perro (Cristhian, 31 de diciembre de 2026):** Perro es completamente aparte del estilo Roblox de Lechita y Panchito. Nada de personajes, cabezas o cosas de cubos. Perro tiene su propio look de película animada en 3D: personajes redondos y detallados, con ojos, manos y ropa de película, como en las referencias (`REFERENCIAS-VISUALES.md`). Las miniaturas se hacen con el mismo motor y las mismas gráficas que su video.
+
+
 # Perro 2: read this first
 The Spanish twin of Perro 1: Lechita 1.5 (Spanish, Nicaragua niche) with the cinematic look as the default (old look: `"style": "clasico"`), a bigger free sound library, and `references/memes-es.md` (Spanish memes, viral phrases, sound and free music ideas). Stories can be about Nicaragua or about a Spanish meme or viral trend.
 

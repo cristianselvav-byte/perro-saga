@@ -1,5 +1,7 @@
 # perro-saga
 
+> **Regla principal de Perro (Cristhian, 31 de diciembre de 2026):** Perro es completamente aparte del estilo Roblox de Lechita y Panchito. Nada de personajes, cabezas o cosas de cubos. Perro tiene su propio look de película animada en 3D: personajes redondos y detallados, con ojos, manos y ropa de película, como en las referencias (`REFERENCIAS-VISUALES.md`). Las miniaturas se hacen con el mismo motor y las mismas gráficas que su video.
+
 > La saga se hace solo con el motor Perro, nunca con Lechita 1.5 (decisión de Cristhian, 31 de diciembre de 2026). La velocidad de render es lo primero que se mejora en el motor.
 
 **Perro**: el motor de videos animados (versión experimental de Lechita) y **Perro 1**: la saga *The Rulebook of Oddport*, un capítulo de 20 minutos por día, en inglés.

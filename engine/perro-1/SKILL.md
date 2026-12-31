@@ -3,6 +3,9 @@ name: perro-1
 description: 'Perro 1: funny, mysterious narrated shorts in English with blocky characters, the new cinematic look (soft light, glow, depth of field), a bigger free sound library and English meme ideas. Use for "perro 1" or English Lechita with the new look; not for Lechita 1, Lechita 1.2, Lechita 1.5 or Perro 2 (the Spanish one).'
 ---
 
+> **Regla principal de Perro (Cristhian, 31 de diciembre de 2026):** Perro es completamente aparte del estilo Roblox de Lechita y Panchito. Nada de personajes, cabezas o cosas de cubos. Perro tiene su propio look de película animada en 3D: personajes redondos y detallados, con ojos, manos y ropa de película, como en las referencias (`REFERENCIAS-VISUALES.md`). Las miniaturas se hacen con el mismo motor y las mismas gráficas que su video.
+
+
 # Perro 1: read this first
 Lechita 1.2 (English) with the cinematic look as the default, plus `references/memes-en.md` (English meme and viral sound ideas, with some Spanish notes). Its Spanish twin is Perro 2. Old look: `"style": "clasico"` (see `references/mejoras.md`).
 

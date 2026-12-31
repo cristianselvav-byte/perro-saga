@@ -1,5 +1,7 @@
 # Regla de calidad visual de Perro (desde el 31 de diciembre de 2026)
 
+> **Regla principal de Perro (Cristhian, 31 de diciembre de 2026):** Perro es completamente aparte del estilo Roblox de Lechita y Panchito. Nada de personajes, cabezas o cosas de cubos. Perro tiene su propio look de película animada en 3D: personajes redondos y detallados, con ojos, manos y ropa de película, como en las referencias (`REFERENCIAS-VISUALES.md`). Las miniaturas se hacen con el mismo motor y las mismas gráficas que su video.
+
 Cristhian: Perro está en mejora constante y la vara visual es altísima ("si no excelencia, a perfección").
 
 Cada cambio visual del motor pasa por esto antes de darse por terminado:
