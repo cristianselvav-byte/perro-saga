@@ -43,7 +43,7 @@ Every episode closes its own problem and moves the season's big thread, like the
 
 ## Voice and emotion guide (ElevenLabs-ready)
 - Every spoken line starts with a mark in square brackets. Use 5 or more per 100 words.
-- Useful marks: [pause] [long pause] [sighs] [whispers] [shouts] [laughs] [giggles] [gasps] [gulps] [nervous] [scared] [panicking, fast] [crying] [sniffs] [amazed] [curious] [deadpan] [sarcastic] [warm, gentle] [proud] [mischievously] [mysterious, slow] [creepy, slow] [excited, fast] [yawns] [storytelling].
+- Useful marks: [pause] [long pause] [sighs] [whispers] [shouts] [laughs] [giggles] [gasps] [gulps] [nervous] [scared] [panicking, fast] [crying] [sniffs] [amazed] [curious] [deadpan] [sarcastic] [warm, gentle] [proud] [mischievously] [mysterious, slow] [creepy, slow] [excited, fast] [yawns]
 - Use "..." for held breaths and CAPITALS for one key word, never whole sentences.
 - Music and sound effects go in the scene's `music` and `sfx` fields, never inside the spoken text, so the voice never reads them.
 - "Copiar para ElevenLabs" on the page copies only what the voice should say, with every mark in place. Paste it and generate without the automatic emotion button.
