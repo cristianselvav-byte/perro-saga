@@ -114,11 +114,11 @@ class FilmFace {
   }
   set(spec: FaceSpec, o: FaceOpts = {}) {
     const eyes = spec.eyes;
-    let upper = 0.12, lower = 0, scale = 1, pupil = 1;
+    let upper = 0.05, lower = 0, scale = 1, pupil = 1;
     if (eyes === "hollow") { upper = 0; scale = 1.12; pupil = 0.62; }
     else if (eyes === "halfLid") upper = 0.5;
     else if (eyes === "lines" || eyes === "closedWavy") upper = 1;
-    else if (eyes === "arcs") { upper = 0.55; lower = 0.75; }
+    else if (eyes === "arcs") { upper = 0.3; lower = 0.72; }
     else if (eyes === "chevron") { upper = 0.62; lower = 0.5; }
     else if (eyes === "dots") { upper = 0.08; pupil = 0.8; }
     if (o.blink && eyes !== "arcs") upper = 1;
@@ -140,7 +140,7 @@ const hairFilm = (style: string, color: string) => {
   back.position.y = HEAD_Y; back.rotation.y = Math.PI; g.add(back);
   const blob = (x: number, y: number, z: number, s: [number, number, number]) => { const b = shadow(new THREE.Mesh(new THREE.SphereGeometry(1, 20, 14), m)); b.position.set(x, y, z); b.scale.set(...s); g.add(b); return b; };
   if (style !== "beanie") { // a swept fringe and big soft locks on the crown give the hair volume (no helmet look)
-    const fr = blob(0.16, HEAD_Y + 0.6, 0.55, [0.62, 0.2, 0.34]); fr.rotation.set(0.35, 0, -0.22);
+    const fr = blob(0.16, HEAD_Y + 0.74, 0.48, [0.6, 0.18, 0.32]); fr.rotation.set(0.5, 0, -0.22);
     for (const [x, z, r] of [[-0.45, 0.05, 0.4], [0.42, 0.0, -0.35], [0.0, -0.4, 0], [-0.25, 0.35, 0.3]] as [number, number, number][]) {
       const l = blob(x, HEAD_Y + 0.68, z, [0.42, 0.26, 0.4]); l.rotation.set(0, r, x * 0.6);
     }
@@ -176,13 +176,15 @@ export const buildFilm = (def: CharacterDef, p: Parts) => {
   const collar = shadow(new THREE.Mesh(new THREE.TorusGeometry(0.3, 0.07, 10, 28), sleeveM)); collar.rotation.x = Math.PI / 2; collar.position.y = 4.05; p.lean.add(collar);
   const shortSleeve = (outfit.sleeves?.length ?? 1) < 0.7, shortLeg = (outfit.legs.length ?? 1) < 0.8;
   for (const s of ["L", "R"] as const) {
-    const sx = s === "L" ? 1 : -1, arm = new THREE.Group(); arm.position.x = -sx * 0.24; p.shoulder[s].add(arm);
+    const sx = s === "L" ? 1 : -1, arm = new THREE.Group(); arm.position.x = -sx * 0.24; arm.rotation.z = sx * 0.09; p.shoulder[s].add(arm);
+    const elbow = new THREE.Group(); elbow.position.y = -0.92; elbow.rotation.set(-0.22, 0, -sx * 0.04); arm.add(elbow);
     const ball = shadow(new THREE.Mesh(new THREE.SphereGeometry(0.24, 20, 14), sleeveM)); ball.position.y = -0.04; arm.add(ball);
     const upper = capsule(0.21, 0.62, shortSleeve ? sleeveM : sleeveM); upper.position.y = -0.55; arm.add(upper);
-    const fore = capsule(0.18, 0.62, shortSleeve ? skinM : sleeveM); fore.position.y = -1.3; arm.add(fore);
-    if (!shortSleeve) { const cuff = shadow(new THREE.Mesh(new THREE.TorusGeometry(0.18, 0.04, 8, 20), sleeveM)); cuff.rotation.x = Math.PI / 2; cuff.position.y = -1.62; arm.add(cuff); }
+    const fore = capsule(0.18, 0.62, shortSleeve ? skinM : sleeveM); fore.position.y = -0.38; elbow.add(fore);
+    const elb = shadow(new THREE.Mesh(new THREE.SphereGeometry(0.19, 16, 12), shortSleeve ? skinM : sleeveM)); elbow.add(elb);
+    if (!shortSleeve) { const cuff = shadow(new THREE.Mesh(new THREE.TorusGeometry(0.18, 0.04, 8, 20), sleeveM)); cuff.rotation.x = Math.PI / 2; cuff.position.y = -0.7; elbow.add(cuff); }
     // hand: palm + four fingers + thumb
-    const hand = new THREE.Group(); hand.position.y = -1.82; arm.add(hand);
+    const hand = new THREE.Group(); hand.position.y = -0.9; hand.rotation.set(0.1, sx * 0.35, 0); elbow.add(hand);
     const palm = shadow(new THREE.Mesh(new THREE.SphereGeometry(1, 20, 14), skinM)); palm.scale.set(0.19, 0.2, 0.11); hand.add(palm);
     for (let i = 0; i < 4; i++) { const f = capsule(0.045, 0.14, skinM); f.position.set((i - 1.5) * 0.085, -0.24, 0.01); f.rotation.x = 0.25; hand.add(f); }
     const th = capsule(0.05, 0.12, skinM); th.position.set(sx * -0.0 + -sx * 0.17, -0.06, 0.06); th.rotation.z = sx * 0.9; hand.add(th);
@@ -190,6 +192,7 @@ export const buildFilm = (def: CharacterDef, p: Parts) => {
     const leg = new THREE.Group(); leg.position.x = -sx * 0.07; p.hip[s].add(leg);
     const thigh = capsule(0.27, 0.6, pantsM); thigh.position.y = -0.45; leg.add(thigh);
     const shin = capsule(0.23, 0.6, shortLeg ? skinM : pantsM); shin.position.y = -1.22; leg.add(shin);
+    leg.rotation.y = sx * 0.08;
     const shoe = shadow(new THREE.Mesh(new RoundedBoxGeometry(0.5, 0.34, 0.82, 6, 0.16), shoeM)); shoe.position.set(0, -1.83, 0.14); leg.add(shoe);
     const sole = shadow(new THREE.Mesh(new RoundedBoxGeometry(0.52, 0.08, 0.84, 4, 0.04), new THREE.MeshStandardMaterial({ color: "#f2efe8", roughness: 0.7 }))); sole.position.set(0, -1.98, 0.14); leg.add(sole);
   }
