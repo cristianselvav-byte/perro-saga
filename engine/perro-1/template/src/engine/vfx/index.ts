@@ -1,3 +1,5 @@
+import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
+import { loteStyle } from "../tex/natural";
 // Effects library. Every effect is stateless: what it shows at frame f is computed from f and a seed only, so frames
 // can be rendered in any order and sub-frame samples (motion blur) just work. Sizes are studs, times are frames at 30 fps.
 // Looks and timings follow the measurements in reconstruction report D, section 5, and were tuned by eye against
@@ -428,7 +430,7 @@ vfx.add("props", (p) => {
   const g = new THREE.Group();
   for (const it of (p.items ?? []) as any[]) {
     const s = it.size ?? [1, 1, 1];
-    const geo = it.shape === "cyl" ? new THREE.CylinderGeometry(s[0], s[2] ?? s[0], s[1], 20) : new THREE.BoxGeometry(s[0], s[1], s[2]);
+    const geo = it.shape === "cyl" ? new THREE.CylinderGeometry(s[0], s[2] ?? s[0], s[1], 20) : (loteStyle.soft ? new RoundedBoxGeometry(s[0], s[1], s[2], 3, Math.min(0.18, Math.min(s[0], s[1], s[2]) * 0.3)) : new THREE.BoxGeometry(s[0], s[1], s[2]));
     const mat = new THREE.MeshStandardMaterial({ color: it.color ?? "#8a7a6a", roughness: 0.9, emissive: it.glow ? new THREE.Color(it.color ?? "#ffffff") : new THREE.Color(0), emissiveIntensity: it.glow ?? 0 });
     const m = new THREE.Mesh(geo, mat);
     m.position.set(...((it.pos ?? [0, 0, 0]) as [number, number, number]));

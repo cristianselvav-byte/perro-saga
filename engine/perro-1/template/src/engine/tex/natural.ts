@@ -1,5 +1,7 @@
 // Lechita 1.2 — natural surfaces: floors, plaster, wood and roof tiles that do not look repeated or plastic.
 import * as THREE from "three";
+import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
+import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { hash01, rng } from "../core/rng";
 import { makeCanvas } from "./textures";
 import { coursedStones, fieldFromCanvas, noiseField, reliefMaterial, type Field, type ReliefOpts } from "./relief";
@@ -125,6 +127,8 @@ export const teja = (light: string, dark: string, repeat: [number, number] = [3,
 };
 
 /** collects boxes by material and draws each material as one instanced mesh, so a detailed street stays cheap */
+/** Perro: sets are built from soft, bevelled pieces instead of hard cubes (set in reel.ts from the file's style) */
+export const loteStyle = { soft: false };
 export class Lote {
   private m = new Map<THREE.Material, THREE.Matrix4[]>();
   constructor(private base = new THREE.Matrix4()) {}
@@ -135,6 +139,22 @@ export class Lote {
     this.m.get(mat)!.push(t); return this;
   }
   a(scene: THREE.Object3D) {
+    if (loteStyle.soft) { // one merged mesh per material, each piece with its own rounded edges (in world units, not stretched)
+      const pos = new THREE.Vector3(), q = new THREE.Quaternion(), sc = new THREE.Vector3();
+      for (const [mat, l] of this.m) {
+        const parts = l.map((t) => {
+          t.decompose(pos, q, sc); const [w, h, d] = [Math.abs(sc.x), Math.abs(sc.y), Math.abs(sc.z)];
+          const rad = Math.min(0.4, Math.min(w, h, d) * 0.42);
+          const g = rad > 0.015 ? new RoundedBoxGeometry(w, h, d, 2, rad) : new THREE.BoxGeometry(w, h, d);
+          const out = g; // keep the smooth bevel normals
+          out.applyMatrix4(new THREE.Matrix4().compose(pos, q, new THREE.Vector3(Math.sign(sc.x) || 1, Math.sign(sc.y) || 1, Math.sign(sc.z) || 1)));
+          return out;
+        });
+        const merged = mergeGeometries(parts, false); if (!merged) continue;
+        const m = new THREE.Mesh(merged, mat); m.castShadow = m.receiveShadow = true; m.frustumCulled = false; scene.add(m);
+      }
+      return;
+    }
     for (const [mat, l] of this.m) { const im = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), mat, l.length); l.forEach((t, i) => im.setMatrixAt(i, t)); im.castShadow = im.receiveShadow = true; im.frustumCulled = false; scene.add(im); }
   }
 }

@@ -6,6 +6,7 @@ import { castFile } from "../../schema/cast";
 import { shotsFile, type ShotSpec } from "../../schema/shots";
 import { evalClip, clips, type Pose } from "../anim/clips";
 import { Avatar, avatarStyle } from "../avatar/build";
+import { loteStyle } from "../tex/natural";
 import { cineEnvironment, cineLook, isNight, motes, perroLook, sunOnScreen } from "../looks/cine";
 import { EXPRESSIONS } from "../avatar/faces";
 import { cameraSpeed, evalCamera } from "../camera/eval";
@@ -180,6 +181,7 @@ programs.add("reel", (e, props) => {
   const cine = file.style !== "clasico";
   avatarStyle.cine = cine;
   avatarStyle.film = perro; // Perro: no blocky people, the film body is the default
+  loteStyle.soft = perro;   // ...and no hard cubes in the sets
   const starts: number[] = [];
   let total = 0;
   for (const s of file.shots) { starts.push(total); total += s.frames; }
